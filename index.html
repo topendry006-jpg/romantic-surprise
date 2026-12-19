@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+  <title>13 причин, почему я тебя люблю ❤️</title>
+  <meta name="description" content="Сердце из слов «I love you» раскрывается как шкатулка с 13 записками и признанием." />
+  <meta name="theme-color" content="#050308" />
+  <meta property="og:title" content="13 причин, почему я тебя люблю" />
+  <meta property="og:description" content="Нажми на сердце — внутри шкатулки 13 причин и одно большое признание." />
+  <meta property="og:type" content="website" />
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Cpath fill='%23ff4d7d' d='M16 28S3 19.5 3 11.5A6.5 6.5 0 0 1 16 8a6.5 6.5 0 0 1 13 3.5C29 19.5 16 28 16 28z'/%3E%3C/svg%3E" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="aura" aria-hidden="true"></div>
+
+  <canvas id="scene" role="img" tabindex="0"
+          aria-label="Сердце из слов «I love you». Когда оно заполнится, нажмите на сердце или Enter, чтобы открыть шкатулку с 13 записками."></canvas>
+
+  <div class="stage" id="introStage" aria-hidden="true">
+    <div class="note" id="note">
+      <p class="caption">Made with love <span class="caption-heart">&#10084;&#65039;</span></p>
+      <p class="hint">нажмите на сердце, чтобы открыть</p>
+    </div>
+  </div>
+
+  <!-- heart-box: two clipped copies of the finished heart turn into lid and base -->
+  <div class="heart-box" id="heartBox" aria-hidden="true">
+    <div class="box-base">
+      <canvas class="box-face" id="baseFace"></canvas>
+    </div>
+    <div class="cavity"><span class="cavity-core"></span></div>
+    <div class="box-lid">
+      <canvas class="box-face" id="lidFace"></canvas>
+    </div>
+  </div>
+
+  <section class="letter-stage" id="letterStage" aria-label="13 причин, почему я тебя люблю" aria-hidden="true" inert>
+    <div class="letters-inner">
+      <div class="notes-grid" id="notesGrid" role="list"></div>
+      <footer class="finale" id="finale">
+        <p class="finale-text">И это только 13 причин. На самом деле их гораздо больше. Я очень сильно тебя люблю! <span class="finale-heart" aria-hidden="true">❤️</span></p>
+        <button class="replay" id="replayBtn" type="button">Посмотреть ещё раз</button>
+      </footer>
+    </div>
+  </section>
+
+  <div class="veil" aria-hidden="true"></div>
+
+  <noscript>
+    <p class="noscript">Этой маленькой шкатулке нужен JavaScript. Включите его и обновите страницу.</p>
+  </noscript>
+
+  <script src="script.js" defer></script>
+</body>
+</html>
